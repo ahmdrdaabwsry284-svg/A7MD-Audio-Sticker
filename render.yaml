@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: a7md-audio-sticker
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
