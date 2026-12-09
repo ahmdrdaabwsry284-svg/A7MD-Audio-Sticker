@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>A7MD | Video Sticker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main class="shell">
+  <nav><div class="brand"><span class="logo">A7</span><span>A7MD <small>VIDEO STICKER</small></span></div><span class="pill">تحويل سريع</span></nav>
+  <section class="hero">
+    <div class="eyebrow">حوّل فيديوك في ثواني</div>
+    <h1>الفيديو يدخل،<br><em>والستيكر يخرج.</em></h1>
+    <p>ارفع فيديو وسنجهز لك ملصقًا متحركًا ونسخة MP4 بالصوت الأصلي، في ملف واحد للتحميل.</p>
+  </section>
+  <section class="panel">
+    <form id="form">
+      <label class="drop" id="drop">
+        <input id="video" name="video" type="file" accept="video/mp4,video/quicktime,video/webm,video/x-matroska">
+        <span class="upload">↑</span>
+        <strong id="file-title">اختار فيديو أو اسحبه هنا</strong>
+        <small id="file-meta">MP4 / MOV / WEBM / MKV · حتى 25 MB</small>
+      </label>
+      <div class="meter"><span></span></div>
+      <button id="submit" type="submit">حوّل الفيديو <b>←</b></button>
+    </form>
+    <div id="status" class="status" aria-live="polite">هنستخدم أول 25 ثانية من الفيديو.</div>
+  </section>
+  <section class="outputs">
+    <article><span class="symbol">▧</span><div><b>ملصق متحرك WebP</b><small>512×512 · بدون صوت</small></div></article>
+    <article><span class="symbol">♫</span><div><b>فيديو MP4</b><small>مع الصوت الأصلي إن وُجد</small></div></article>
+  </section>
+  <footer>الملفات تُعالج مؤقتًا وتُحذف بعد انتهاء الطلب. <span>© A7MD</span></footer>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
